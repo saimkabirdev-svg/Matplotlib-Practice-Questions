@@ -1,0 +1,68 @@
+MATPLOTLIB PRACTICE TASKS
+
+PyPlot API • Univariate & Bivariate Data Visualization
+Purpose: Reconstructed practice questions based on the Python code you provided. This file contains tasks only, so you can attempt them again without seeing the solutions.
+
+Section 1 — Basic PyPlot
+
+1.	Import Matplotlib's pyplot module using the alias plt.
+2.	Create two lists: x = [1, 2, 3] and y = [4, 5, 6].
+3.	Create a line plot using x for the horizontal axis and y for the vertical axis.
+4.	Display grid lines on the plot.
+5.	Display the plot using plt.show().
+
+Section 2 — Univariate Analysis: Numerical Data
+
+Use the following salary dataset to complete the tasks:
+25000, 30000, 25800, 69000, 58000, 48000, 47000, 59000, 58000, 12000, 15000, 26000, 25800, 25900, 35690, 36000
+6.	Import Pandas using the alias pd.
+7.	Create a dictionary with one key, salary, containing all the salary values listed above.
+8.	Convert the dictionary into a Pandas DataFrame named df.
+9.	Display the first five rows of the DataFrame.
+10.	Display the shape of the DataFrame. Identify what each number in the shape represents.
+11.	Use the PyPlot API to create a line plot of the salary column.
+12.	Customize the line plot with a red line, square markers, a dotted linestyle, and a linewidth of 2.
+13.	Add grid lines and display the customized salary plot.
+14.	Create a histogram of the salary column using 10 bins and a green color.
+15.	Display the histogram. Observe how the salary values are distributed across the bins.
+
+Section 3 — Univariate Analysis: Categorical Data
+
+Add a dept column to the existing DataFrame. Use the following department values in the same order as the salary records:
+HR, IT, Finance, Tech, Sales, Operations, Management, IT, Tech, HR, Finance, CMO, Sales, IT, HR, IT
+16.	Create a new DataFrame column named dept using the department values above.
+17.	Display the first five rows to verify that the new column has been added.
+18.	Use value_counts() to calculate how many employees belong to each department.
+19.	Store the department frequency result in a variable named count and display it.
+20.	Create a pie chart using the department counts.
+21.	Use the department names as pie-chart labels.
+22.	Separate each pie slice slightly from the centre using an explode setting.
+23.	Display percentage values on the pie chart using the autopct parameter.
+24.	Display the pie chart.
+25.	Create a bar chart showing the number of employees in each department.
+26.	Use department names on the x-axis and their counts as bar heights.
+27.	Display the bar chart and compare it with the pie chart.
+
+Section 4 — Bivariate Analysis
+
+Add the following age values to the existing DataFrame, in the same row order:
+20, 25, 24, 24, 26, 25, 20, 19, 18, 36, 27, 36, 31, 32, 35, 29
+28.	Create a new column named Age and add the age values above to the DataFrame.
+29.	Display the first five rows to check the updated DataFrame.
+30.	Create a scatter plot with Age on the x-axis and salary on the y-axis.
+31.	Set the scatter plot marker color to orange and display the plot.
+32.	Sort the DataFrame by the Age column and store the sorted result in a variable named sort_age.
+33.	Create a line plot using the sorted age values on the x-axis and the corresponding salary values on the y-axis.
+34.	Set the line color to red, add grid lines, and display the plot.
+35.	Compare the scatter plot and line plot. Which one makes the relationship between age and salary easier to inspect, and why?
+
+Section 5 — Understanding & Reflection
+
+36.	What does univariate analysis mean?
+37.	What is the difference between numerical and categorical data?
+38.	Which plots from this exercise are suitable for visualizing one numerical variable?
+39.	Which plots from this exercise are suitable for visualizing categorical frequencies?
+40.	What is bivariate analysis?
+41.	What information can a scatter plot reveal about two numerical variables?
+42.	Why should the salary values be plotted against the ages from the same DataFrame rows?
+43.	What is the purpose of sorting the DataFrame by Age before drawing the line plot?
